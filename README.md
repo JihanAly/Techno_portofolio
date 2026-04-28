@@ -1,8 +1,8 @@
 # Techno_portofolio
 
 
-##Nama: Jihan Alya Naflah
-##Nim: 2409116082
+## Nama: Jihan Alya Naflah
+## Nim: 2409116082
 
 
 
